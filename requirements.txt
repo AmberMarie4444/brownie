@@ -23,7 +23,7 @@ attrs==25.4.0
     #   referencing
 bitarray==3.8.0
     # via eth-account
-cbor2==5.7.1
+cbor2==5.9.0
     # via vyper
 cchecksum==0.3.7.dev0
     # via
