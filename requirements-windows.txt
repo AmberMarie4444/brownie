@@ -290,7 +290,7 @@ regex==2025.11.3
     # via
     #   -r requirements.txt
     #   parsimonious
-requests==2.32.5
+requests==2.33.0
     # via
     #   -r requirements.txt
     #   py-solc-x
