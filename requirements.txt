@@ -19,7 +19,6 @@ attrs==25.4.0
     #   aiohttp
     #   hypothesis
     #   jsonschema
-    #   pytest
     #   referencing
 bitarray==3.8.0
     # via eth-account
@@ -173,7 +172,6 @@ psutil==5.9.8
 py==1.11.0
     # via
     #   -r requirements.in
-    #   pytest
     #   pytest-forked
 py-solc-ast==1.2.10
     # via -r requirements.in
@@ -197,9 +195,10 @@ pygments==2.19.2
     # via
     #   -r requirements.in
     #   pygments-lexer-solidity
+    #   pytest
 pygments-lexer-solidity==0.7.0
     # via -r requirements.in
-pytest==6.2.5
+pytest==9.0.3
     # via
     #   -r requirements.in
     #   pytest-forked
@@ -245,8 +244,6 @@ six==1.17.0
     # via pytest-xdist
 sortedcontainers==2.4.0
     # via hypothesis
-toml==0.10.2
-    # via pytest
 toolz==1.1.0
     # via cytoolz
 tqdm==4.67.1
